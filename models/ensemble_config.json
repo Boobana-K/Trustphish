@@ -1,0 +1,9 @@
+{
+    "bert_weight": 0.5,
+    "xgboost_weight": 0.5,
+    "threshold": 0.5,
+    "label_mapping": {
+        "0": "Legitimate",
+        "1": "Phishing"
+    }
+}

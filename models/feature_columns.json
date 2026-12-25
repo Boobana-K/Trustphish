@@ -1,0 +1,14 @@
+[
+    "has_url",
+    "url_count",
+    "contains_ip_url",
+    "contains_shortened_url",
+    "urgency_score",
+    "special_char_ratio",
+    "uppercase_ratio",
+    "exclamation_count",
+    "question_count",
+    "subject_length",
+    "body_length",
+    "word_count"
+]
